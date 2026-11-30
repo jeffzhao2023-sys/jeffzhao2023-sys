@@ -1,29 +1,8 @@
 window.DUANBAN_DATA = {
   "generated": "2026-11-26 15:45:03",
-  "today": "20261126",
-  "emotion": "混沌期",
-  "alerts": [
-    {
-      "time": "09:30:15",
-      "type": "止损卖出",
-      "code": "002685",
-      "name": "华东重机",
-      "breakDate": "20261125",
-      "price": 8.09,
-      "note": "跌破5日线(8.31) 浮盈-10.01%",
-      "emotion": "退潮期"
-    },
-    {
-      "time": "14:50:31",
-      "type": "断板后买入",
-      "code": "603324",
-      "name": "盛剑科技",
-      "breakDate": "20261124",
-      "price": 35.3,
-      "note": "断板后第2日尾盘站上5日线(31.02)",
-      "emotion": "退潮期"
-    }
-  ],
+  "today": "20261130",
+  "emotion": "正常期",
+  "alerts": [],
   "candidates": [
     {
       "code": "601811",
@@ -732,6 +711,19 @@ window.DUANBAN_DATA = {
       "breakOpen": 16.75,
       "breakNoBuy": "断板日冲高",
       "firstSelectDate": "20261125"
+    },
+    {
+      "code": "603960",
+      "name": "克来机电",
+      "boards": 6,
+      "prevClose": 22.51,
+      "runUp": 77.2,
+      "selectDate": "20261130",
+      "baseClose": 22.51,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
+      "status": "候选"
     }
   ],
   "records": [
