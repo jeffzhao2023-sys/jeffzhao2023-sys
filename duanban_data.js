@@ -1,5 +1,5 @@
 window.DUANBAN_DATA = {
-  "generated": "2026-12-01 14:45:08",
+  "generated": "2026-12-01 14:47:41",
   "today": "20261201",
   "emotion": "正常期",
   "alerts": [
@@ -59,9 +59,9 @@ window.DUANBAN_DATA = {
       "selectDate": "20260924",
       "status": "候选",
       "firstSelectDate": "20260928",
-      "price": 6.15,
-      "pct": -2.07,
-      "sincePct": -26.17
+      "price": 6.16,
+      "pct": -1.91,
+      "sincePct": -26.05
     },
     {
       "code": "001234",
@@ -86,9 +86,9 @@ window.DUANBAN_DATA = {
       "prevClose": 8.43,
       "selectDate": "20260928",
       "status": "候选",
-      "price": 5.82,
-      "pct": -2.51,
-      "sincePct": -30.96
+      "price": 5.81,
+      "pct": -2.68,
+      "sincePct": -31.08
     },
     {
       "code": "603396",
@@ -99,9 +99,9 @@ window.DUANBAN_DATA = {
       "prevClose": 35.32,
       "selectDate": "20261116",
       "status": "候选",
-      "price": 25.36,
-      "pct": -6.35,
-      "sincePct": -35.31,
+      "price": 25.34,
+      "pct": -6.43,
+      "sincePct": -35.36,
       "firstSelectDate": "20260929",
       "breakDate": "20261116",
       "breakOpen": 32.69,
@@ -117,9 +117,9 @@ window.DUANBAN_DATA = {
       "selectDate": "20260930",
       "status": "候选",
       "firstSelectDate": "20260929",
-      "price": 12.72,
-      "pct": -2.0,
-      "sincePct": -31.58
+      "price": 12.76,
+      "pct": -1.69,
+      "sincePct": -31.36
     },
     {
       "code": "000678",
@@ -131,9 +131,9 @@ window.DUANBAN_DATA = {
       "selectDate": "20261029",
       "status": "作废",
       "firstSelectDate": "20260930",
-      "price": 19.37,
-      "pct": -9.06,
-      "sincePct": 65.27,
+      "price": 19.38,
+      "pct": -9.01,
+      "sincePct": 65.36,
       "breakDate": "20261029",
       "breakOpen": 19.37,
       "breakNoBuy": "断板日冲高",
@@ -148,9 +148,9 @@ window.DUANBAN_DATA = {
       "prevClose": 12.24,
       "selectDate": "20261008",
       "status": "候选",
-      "price": 7.06,
-      "pct": 4.44,
-      "sincePct": -42.32
+      "price": 7.07,
+      "pct": 4.59,
+      "sincePct": -42.24
     },
     {
       "code": "600241",
@@ -162,9 +162,9 @@ window.DUANBAN_DATA = {
       "selectDate": "20261013",
       "status": "候选",
       "firstSelectDate": "20261008",
-      "price": 7.61,
-      "pct": 0.13,
-      "sincePct": -21.71
+      "price": 7.59,
+      "pct": -0.13,
+      "sincePct": -21.91
     },
     {
       "code": "002242",
@@ -190,9 +190,9 @@ window.DUANBAN_DATA = {
       "selectDate": "20261012",
       "status": "候选",
       "firstSelectDate": "20261012",
-      "price": 19.43,
-      "pct": -1.97,
-      "sincePct": -20.5
+      "price": 19.54,
+      "pct": -1.41,
+      "sincePct": -20.05
     },
     {
       "code": "605058",
@@ -202,9 +202,9 @@ window.DUANBAN_DATA = {
       "runUp": 61.4,
       "selectDate": "20260917",
       "baseClose": 44.33,
-      "price": 47.01,
-      "pct": 0.23,
-      "sincePct": 6.05,
+      "price": 47.46,
+      "pct": 1.19,
+      "sincePct": 7.06,
       "status": "候选"
     },
     {
@@ -215,9 +215,9 @@ window.DUANBAN_DATA = {
       "runUp": 36.5,
       "selectDate": "20260918",
       "baseClose": 19.88,
-      "price": 16.52,
-      "pct": 3.19,
-      "sincePct": -16.9,
+      "price": 16.56,
+      "pct": 3.44,
+      "sincePct": -16.7,
       "status": "候选"
     },
     {
@@ -228,9 +228,9 @@ window.DUANBAN_DATA = {
       "runUp": 33.1,
       "selectDate": "20260918",
       "baseClose": 22.34,
-      "price": 14.48,
-      "pct": -2.49,
-      "sincePct": -35.18,
+      "price": 14.5,
+      "pct": -2.36,
+      "sincePct": -35.09,
       "status": "候选"
     },
     {
@@ -241,9 +241,9 @@ window.DUANBAN_DATA = {
       "runUp": 38.3,
       "selectDate": "20260921",
       "baseClose": 13.48,
-      "price": 9.47,
-      "pct": -2.37,
-      "sincePct": -29.75,
+      "price": 9.45,
+      "pct": -2.58,
+      "sincePct": -29.9,
       "status": "候选"
     },
     {
@@ -321,9 +321,9 @@ window.DUANBAN_DATA = {
       "runUp": 40.7,
       "selectDate": "20260924",
       "baseClose": 2.94,
-      "price": 1.91,
-      "pct": 1.06,
-      "sincePct": -35.03,
+      "price": 1.9,
+      "pct": 0.53,
+      "sincePct": -35.37,
       "status": "候选",
       "firstSelectDate": "20260924"
     },
@@ -349,9 +349,9 @@ window.DUANBAN_DATA = {
       "runUp": 37.0,
       "selectDate": "20261013",
       "baseClose": 6.63,
-      "price": 4.3,
-      "pct": -2.49,
-      "sincePct": -35.14,
+      "price": 4.31,
+      "pct": -2.27,
+      "sincePct": -34.99,
       "status": "候选"
     },
     {
@@ -362,9 +362,9 @@ window.DUANBAN_DATA = {
       "runUp": 35.5,
       "selectDate": "20261014",
       "baseClose": 11.42,
-      "price": 7.62,
-      "pct": -3.3,
-      "sincePct": -33.27,
+      "price": 7.63,
+      "pct": -3.17,
+      "sincePct": -33.19,
       "status": "候选"
     },
     {
@@ -375,9 +375,9 @@ window.DUANBAN_DATA = {
       "runUp": 50.2,
       "selectDate": "20261015",
       "baseClose": 8.86,
-      "price": 6.97,
-      "pct": -5.81,
-      "sincePct": -21.33,
+      "price": 6.99,
+      "pct": -5.54,
+      "sincePct": -21.11,
       "status": "候选",
       "firstSelectDate": "20261014"
     },
@@ -402,9 +402,9 @@ window.DUANBAN_DATA = {
       "runUp": 46.5,
       "selectDate": "20261015",
       "baseClose": 8.1,
-      "price": 6.91,
-      "pct": -7.12,
-      "sincePct": -14.69,
+      "price": 6.9,
+      "pct": -7.26,
+      "sincePct": -14.81,
       "status": "候选"
     },
     {
@@ -455,9 +455,9 @@ window.DUANBAN_DATA = {
       "runUp": 68.8,
       "selectDate": "20261023",
       "baseClose": 9.26,
-      "price": 10.18,
-      "pct": 3.56,
-      "sincePct": 9.94,
+      "price": 10.08,
+      "pct": 2.54,
+      "sincePct": 8.86,
       "status": "候选",
       "firstSelectDate": "20261021"
     },
@@ -485,9 +485,9 @@ window.DUANBAN_DATA = {
       "runUp": 61.0,
       "selectDate": "20261023",
       "baseClose": 13.19,
-      "price": 12.38,
-      "pct": -7.34,
-      "sincePct": -6.14,
+      "price": 12.36,
+      "pct": -7.49,
+      "sincePct": -6.29,
       "status": "候选",
       "firstSelectDate": "20261022"
     },
@@ -585,9 +585,9 @@ window.DUANBAN_DATA = {
       "runUp": 41.6,
       "selectDate": "20261105",
       "baseClose": 68.95,
-      "price": 49.98,
-      "pct": -3.21,
-      "sincePct": -27.51,
+      "price": 50.16,
+      "pct": -2.87,
+      "sincePct": -27.25,
       "status": "候选",
       "breakDate": "20261105",
       "breakOpen": 75.84,
@@ -629,9 +629,9 @@ window.DUANBAN_DATA = {
       "runUp": 86.5,
       "selectDate": "20261113",
       "baseClose": 6.53,
-      "price": 4.53,
-      "pct": -6.02,
-      "sincePct": -30.63,
+      "price": 4.51,
+      "pct": -6.43,
+      "sincePct": -30.93,
       "status": "候选",
       "breakDate": "20261113",
       "breakOpen": 6.5,
@@ -734,9 +734,9 @@ window.DUANBAN_DATA = {
       "runUp": 63.5,
       "selectDate": "20261126",
       "baseClose": 16.2,
-      "price": 20.7,
-      "pct": -3.27,
-      "sincePct": 27.78,
+      "price": 20.6,
+      "pct": -3.74,
+      "sincePct": 27.16,
       "status": "待返场",
       "breakDate": "20261125",
       "breakOpen": 16.75,
@@ -768,9 +768,9 @@ window.DUANBAN_DATA = {
       "runUp": 77.0,
       "selectDate": "20261201",
       "baseClose": 9.45,
-      "price": 9.0,
-      "pct": -4.76,
-      "sincePct": -4.76,
+      "price": 9.01,
+      "pct": -4.66,
+      "sincePct": -4.66,
       "status": "候选"
     },
     {
@@ -1289,7 +1289,7 @@ window.DUANBAN_DATA = {
       "emotion": "正常期",
       "status": "待返场",
       "cost": 21.35,
-      "price": 20.7,
+      "price": 20.6,
       "daysAfterBreak": 4,
       "pnl": -7.26,
       "buyDate": "20261130",
