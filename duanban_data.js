@@ -2,7 +2,18 @@ window.DUANBAN_DATA = {
   "generated": "2026-11-30 15:10:04",
   "today": "20261201",
   "emotion": "正常期",
-  "alerts": [],
+  "alerts": [
+    {
+      "time": "09:30:02",
+      "type": "止损卖出",
+      "code": "002771",
+      "name": "真视通",
+      "breakDate": "20261124",
+      "price": 19.66,
+      "note": "跌破5日线(20.19) 浮盈10.70%",
+      "emotion": "正常期"
+    }
+  ],
   "candidates": [
     {
       "code": "601811",
@@ -1186,9 +1197,9 @@ window.DUANBAN_DATA = {
       "emotion": "正常期",
       "status": "持有中",
       "cost": 17.76,
-      "price": 21.85,
-      "daysAfterBreak": 4,
-      "pnl": 23.03,
+      "price": 19.66,
+      "daysAfterBreak": 5,
+      "pnl": 10.7,
       "buyDate": "20261124",
       "buyPrice": 17.76,
       "buyTime": "14:50:12",
@@ -1197,7 +1208,7 @@ window.DUANBAN_DATA = {
       "sellTime": null,
       "sellPrice": null,
       "sellReason": "持有中",
-      "period": 4
+      "period": 5
     },
     {
       "code": "002685",
@@ -1234,9 +1245,9 @@ window.DUANBAN_DATA = {
       "emotion": "退潮期",
       "status": "持有中",
       "cost": 35.3,
-      "price": 38.21,
-      "daysAfterBreak": 4,
-      "pnl": 8.24,
+      "price": 40.0,
+      "daysAfterBreak": 5,
+      "pnl": 13.31,
       "buyDate": "20261126",
       "buyPrice": 35.3,
       "buyTime": "14:50:31",
@@ -1245,7 +1256,7 @@ window.DUANBAN_DATA = {
       "sellTime": null,
       "sellPrice": null,
       "sellReason": "持有中",
-      "period": 2
+      "period": 3
     },
     {
       "code": "002579",
@@ -1258,9 +1269,9 @@ window.DUANBAN_DATA = {
       "emotion": "正常期",
       "status": "持有中",
       "cost": 21.35,
-      "price": 21.36,
-      "daysAfterBreak": 3,
-      "pnl": 0.05,
+      "price": 19.92,
+      "daysAfterBreak": 4,
+      "pnl": -6.7,
       "buyDate": "20261130",
       "buyPrice": 21.35,
       "buyTime": "14:50:13",
