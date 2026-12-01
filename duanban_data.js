@@ -1,19 +1,8 @@
 window.DUANBAN_DATA = {
-  "generated": "2026-11-30 15:05:04",
-  "today": "20261130",
+  "generated": "2026-11-30 15:10:04",
+  "today": "20261201",
   "emotion": "正常期",
-  "alerts": [
-    {
-      "time": "14:50:13",
-      "type": "断板后买入",
-      "code": "002579",
-      "name": "中京电子",
-      "breakDate": "20261125",
-      "price": 21.35,
-      "note": "断板后第3日尾盘站上5日线(19.14)",
-      "emotion": "正常期"
-    }
-  ],
+  "alerts": [],
   "candidates": [
     {
       "code": "601811",
@@ -739,6 +728,32 @@ window.DUANBAN_DATA = {
       "breakDate": "20261130",
       "breakOpen": 22.51,
       "breakNoBuy": "断板日冲高"
+    },
+    {
+      "code": "002872",
+      "name": "天圣制药",
+      "boards": 5,
+      "prevClose": 9.45,
+      "runUp": 77.0,
+      "selectDate": "20261201",
+      "baseClose": 9.45,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
+      "status": "候选"
+    },
+    {
+      "code": "603030",
+      "name": "全筑股份",
+      "boards": 5,
+      "prevClose": 3.48,
+      "runUp": 79.4,
+      "selectDate": "20261201",
+      "baseClose": 3.48,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
+      "status": "候选"
     }
   ],
   "records": [
