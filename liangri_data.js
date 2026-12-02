@@ -1,8 +1,8 @@
 window.LIANGRI_DATA = {
- "generated": "2026-12-02 08:36:19",
+ "generated": "2026-12-03 04:48:00",
  "window": {
-  "start": "20260203",
-  "end": "20261202",
+  "start": "20260204",
+  "end": "20261203",
   "days": 200
  },
  "summary": {
@@ -11,7 +11,7 @@ window.LIANGRI_DATA = {
   "avgPnl": 2.04,
   "totalPnl": 38.76,
   "open": 0,
-  "missed": 35
+  "missed": 36
  },
  "records": [
   {
@@ -1023,6 +1023,24 @@ window.LIANGRI_DATA = {
    "pnl": -11.71,
    "period": 1,
    "status": "已了结"
+  },
+  {
+   "code": "002197",
+   "name": "证通电子",
+   "boards": 6,
+   "selectDate": "20261203",
+   "breakDate": null,
+   "lastBoardDate": "20261202",
+   "lastBoardTurn": 52.04,
+   "buyDate": "",
+   "buyPrice": null,
+   "buyWay": "",
+   "sellDate": "",
+   "sellPrice": null,
+   "reason": "未断板",
+   "pnl": null,
+   "period": null,
+   "status": "未买入"
   }
  ]
 };

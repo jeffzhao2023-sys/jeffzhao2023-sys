@@ -1,19 +1,8 @@
 window.DUANBAN_DATA = {
   "generated": "2026-12-02 15:05:03",
-  "today": "20261202",
+  "today": "20261203",
   "emotion": "混沌期",
-  "alerts": [
-    {
-      "time": "14:50:20",
-      "type": "断板后买入",
-      "code": "603960",
-      "name": "克来机电",
-      "breakDate": "20261130",
-      "price": 22.89,
-      "note": "断板后第2日尾盘站上5日线(22.15)",
-      "emotion": "退潮期"
-    }
-  ],
+  "alerts": [],
   "candidates": [
     {
       "code": "601811",
@@ -773,10 +762,10 @@ window.DUANBAN_DATA = {
     {
       "code": "002197",
       "name": "证通电子",
-      "boards": 5,
-      "prevClose": 9.39,
-      "runUp": 63.6,
-      "selectDate": "20261202",
+      "boards": 6,
+      "prevClose": 10.33,
+      "runUp": 80.0,
+      "selectDate": "20261203",
       "baseClose": 9.39,
       "price": 10.33,
       "pct": 10.01,
@@ -784,7 +773,34 @@ window.DUANBAN_DATA = {
       "status": "候选",
       "breakDate": "20261202",
       "breakOpen": 9.35,
-      "breakNoBuy": "断板日冲高"
+      "breakNoBuy": "断板日冲高",
+      "firstSelectDate": "20261202"
+    },
+    {
+      "code": "002261",
+      "name": "拓维信息",
+      "boards": 5,
+      "prevClose": 30.7,
+      "runUp": 61.2,
+      "selectDate": "20261203",
+      "baseClose": 30.7,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
+      "status": "候选"
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "boards": 5,
+      "prevClose": 20.33,
+      "runUp": 61.1,
+      "selectDate": "20261203",
+      "baseClose": 20.33,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
+      "status": "候选"
     }
   ],
   "records": [
