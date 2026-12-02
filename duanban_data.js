@@ -1,49 +1,8 @@
 window.DUANBAN_DATA = {
   "generated": "2026-12-01 15:00:24",
-  "today": "20261201",
-  "emotion": "正常期",
-  "alerts": [
-    {
-      "time": "09:30:02",
-      "type": "止损卖出",
-      "code": "002771",
-      "name": "真视通",
-      "breakDate": "20261124",
-      "price": 19.66,
-      "note": "跌破5日线(20.19) 浮盈10.70%",
-      "emotion": "正常期"
-    },
-    {
-      "time": "09:30:34",
-      "type": "止损卖出",
-      "code": "002579",
-      "name": "中京电子",
-      "breakDate": "20261130",
-      "price": 19.8,
-      "note": "跌破5日线(19.87) 浮盈-7.26%",
-      "emotion": "正常期"
-    },
-    {
-      "time": "09:33:39",
-      "type": "止盈卖出",
-      "code": "603324",
-      "name": "盛剑科技",
-      "breakDate": "20261126",
-      "price": 38.2,
-      "note": "最高浮盈16.23%回落至8.22%",
-      "emotion": "正常期"
-    },
-    {
-      "time": "14:55:19",
-      "type": "返场买入",
-      "code": "002579",
-      "name": "中京电子",
-      "breakDate": "20261125",
-      "price": 20.7,
-      "note": "止损后重新站上5日线(20.05)，返场买入",
-      "emotion": "正常期"
-    }
-  ],
+  "today": "20261202",
+  "emotion": "退潮期",
+  "alerts": [],
   "candidates": [
     {
       "code": "601811",
@@ -797,6 +756,19 @@ window.DUANBAN_DATA = {
       "price": 3.48,
       "pct": 0.0,
       "sincePct": 0.0,
+      "status": "候选"
+    },
+    {
+      "code": "002197",
+      "name": "证通电子",
+      "boards": 5,
+      "prevClose": 9.39,
+      "runUp": 63.6,
+      "selectDate": "20261202",
+      "baseClose": 9.39,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
       "status": "候选"
     }
   ],
