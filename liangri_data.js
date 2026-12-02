@@ -1,37 +1,19 @@
 window.LIANGRI_DATA = {
- "generated": "2026-11-26 15:18:46",
+ "generated": "2026-12-02 08:36:19",
  "window": {
-  "start": "20260128",
-  "end": "20261126",
+  "start": "20260203",
+  "end": "20261202",
   "days": 200
  },
  "summary": {
-  "trades": 17,
-  "winRate": 35.3,
-  "avgPnl": 1.91,
-  "totalPnl": 32.51,
-  "open": 1,
-  "missed": 36
+  "trades": 19,
+  "winRate": 36.8,
+  "avgPnl": 2.04,
+  "totalPnl": 38.76,
+  "open": 0,
+  "missed": 35
  },
  "records": [
-  {
-   "code": "601212",
-   "name": "白银有色",
-   "boards": 6,
-   "selectDate": "20260128",
-   "breakDate": "20260130",
-   "lastBoardDate": "20260129",
-   "lastBoardTurn": 8.56,
-   "buyDate": "",
-   "buyPrice": null,
-   "buyWay": "",
-   "sellDate": "",
-   "sellPrice": null,
-   "reason": "20260203 起连续两日破5日线，不再买入",
-   "pnl": null,
-   "period": null,
-   "status": "未买入"
-  },
   {
    "code": "002455",
    "name": "百川股份",
@@ -975,13 +957,14 @@ window.LIANGRI_DATA = {
    "buyDate": "20261124",
    "buyTime": "2026-11-24 14:50:00",
    "buyPrice": 17.76,
-   "buyWay": "买入",
-   "sellDate": "",
-   "sellPrice": null,
-   "reason": "",
-   "pnl": null,
-   "period": null,
-   "status": "持仓中"
+   "buyWay": "买入A",
+   "sellTime": "2026-11-30 09:30:00",
+   "sellDate": "20261130",
+   "sellPrice": 20.95,
+   "reason": "7%未板次日开盘卖",
+   "pnl": 17.96,
+   "period": 4,
+   "status": "已了结"
   },
   {
    "code": "603324",
@@ -1009,17 +992,37 @@ window.LIANGRI_DATA = {
    "boards": 5,
    "selectDate": "20261126",
    "breakDate": null,
-   "lastBoardDate": "20261125",
-   "lastBoardTurn": 42.49,
+   "lastBoardDate": "20261127",
+   "lastBoardTurn": 37.96,
    "buyDate": "",
    "buyPrice": null,
    "buyWay": "",
    "sellDate": "",
    "sellPrice": null,
-   "reason": "未断板",
+   "reason": "20261126 炸板，不再买入",
    "pnl": null,
    "period": null,
    "status": "未买入"
+  },
+  {
+   "code": "603960",
+   "name": "克来机电",
+   "boards": 6,
+   "selectDate": "20261130",
+   "breakDate": "20261130",
+   "lastBoardDate": "20261127",
+   "lastBoardTurn": 23.78,
+   "buyDate": "20261130",
+   "buyTime": "2026-11-30 14:50:00",
+   "buyPrice": 24.09,
+   "buyWay": "买入A",
+   "sellTime": "2026-12-01 09:30:00",
+   "sellDate": "20261201",
+   "sellPrice": 21.27,
+   "reason": "止损",
+   "pnl": -11.71,
+   "period": 1,
+   "status": "已了结"
   }
  ]
 };
