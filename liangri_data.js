@@ -1,17 +1,17 @@
 window.LIANGRI_DATA = {
- "generated": "2026-12-03 04:48:00",
+ "generated": "2026-12-04 09:04:22",
  "window": {
-  "start": "20260204",
-  "end": "20261203",
+  "start": "20260205",
+  "end": "20261204",
   "days": 200
  },
  "summary": {
-  "trades": 19,
-  "winRate": 36.8,
-  "avgPnl": 2.04,
-  "totalPnl": 38.76,
+  "trades": 20,
+  "winRate": 35.0,
+  "avgPnl": 1.72,
+  "totalPnl": 34.39,
   "open": 0,
-  "missed": 36
+  "missed": 35
  },
  "records": [
   {
@@ -434,15 +434,17 @@ window.LIANGRI_DATA = {
    "breakDate": "20260708",
    "lastBoardDate": "20260707",
    "lastBoardTurn": 9.55,
-   "buyDate": "",
-   "buyPrice": null,
-   "buyWay": "",
-   "sellDate": "",
-   "sellPrice": null,
-   "reason": "20260708 退潮期，不再买入",
-   "pnl": null,
-   "period": null,
-   "status": "未买入"
+   "buyDate": "20260708",
+   "buyTime": "2026-07-08 14:50:00",
+   "buyPrice": 18.3,
+   "buyWay": "买入A",
+   "sellTime": "2026-07-09 09:30:00",
+   "sellDate": "20260709",
+   "sellPrice": 17.5,
+   "reason": "止损",
+   "pnl": -4.37,
+   "period": 1,
+   "status": "已了结"
   },
   {
    "code": "603137",
