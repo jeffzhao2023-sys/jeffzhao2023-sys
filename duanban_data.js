@@ -1,19 +1,8 @@
 window.DUANBAN_DATA = {
   "generated": "2026-12-04 15:05:03",
-  "today": "20261204",
+  "today": "20261207",
   "emotion": "退潮期",
-  "alerts": [
-    {
-      "time": "14:50:05",
-      "type": "断板后买入",
-      "code": "002197",
-      "name": "证通电子",
-      "breakDate": "20261202",
-      "price": 10.13,
-      "note": "断板后第2日尾盘站上5日线(9.62)",
-      "emotion": "退潮期"
-    }
-  ],
+  "alerts": [],
   "candidates": [
     {
       "code": "601811",
@@ -816,6 +805,45 @@ window.DUANBAN_DATA = {
       "firstSelectDate": "20261203",
       "breakDate": "20261204",
       "breakNoBuy": "放量断板"
+    },
+    {
+      "code": "000536",
+      "name": "华映科技",
+      "boards": 3,
+      "prevClose": 3.97,
+      "runUp": 42.8,
+      "selectDate": "20261207",
+      "baseClose": 3.97,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
+      "status": "候选"
+    },
+    {
+      "code": "600198",
+      "name": "大唐电信",
+      "boards": 3,
+      "prevClose": 8.01,
+      "runUp": 43.5,
+      "selectDate": "20261207",
+      "baseClose": 8.01,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
+      "status": "候选"
+    },
+    {
+      "code": "603232",
+      "name": "格尔软件",
+      "boards": 3,
+      "prevClose": 19.37,
+      "runUp": 67.6,
+      "selectDate": "20261207",
+      "baseClose": 19.37,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
+      "status": "候选"
     }
   ],
   "records": [
