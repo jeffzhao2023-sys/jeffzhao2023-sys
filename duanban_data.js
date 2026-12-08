@@ -1,29 +1,8 @@
 window.DUANBAN_DATA = {
   "generated": "2026-12-07 15:00:25",
-  "today": "20261207",
+  "today": "20261208",
   "emotion": "退潮期",
-  "alerts": [
-    {
-      "time": "09:30:14",
-      "type": "止损卖出",
-      "code": "002197",
-      "name": "证通电子",
-      "breakDate": "20261204",
-      "price": 9.82,
-      "note": "跌破5日线(9.88) 浮盈-3.06%",
-      "emotion": "退潮期"
-    },
-    {
-      "time": "14:55:20",
-      "type": "返场买入",
-      "code": "002197",
-      "name": "证通电子",
-      "breakDate": "20261202",
-      "price": 10.78,
-      "note": "止损后重新站上5日线(10.07)，返场买入",
-      "emotion": "退潮期"
-    }
-  ],
+  "alerts": [],
   "candidates": [
     {
       "code": "601811",
@@ -830,15 +809,16 @@ window.DUANBAN_DATA = {
     {
       "code": "000536",
       "name": "华映科技",
-      "boards": 3,
-      "prevClose": 3.97,
-      "runUp": 42.8,
-      "selectDate": "20261207",
+      "boards": 4,
+      "prevClose": 4.37,
+      "runUp": 57.2,
+      "selectDate": "20261208",
       "baseClose": 3.97,
       "price": 4.37,
       "pct": 10.08,
       "sincePct": 10.08,
-      "status": "候选"
+      "status": "候选",
+      "firstSelectDate": "20261207"
     },
     {
       "code": "600198",
