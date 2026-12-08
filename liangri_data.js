@@ -1,8 +1,8 @@
 window.LIANGRI_DATA = {
- "generated": "2026-12-07 08:40:12",
+ "generated": "2026-12-08 08:00:55",
  "window": {
-  "start": "20260206",
-  "end": "20261207",
+  "start": "20260209",
+  "end": "20261208",
   "days": 200
  },
  "summary": {
