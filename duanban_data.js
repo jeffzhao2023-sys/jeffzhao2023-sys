@@ -1,19 +1,8 @@
 window.DUANBAN_DATA = {
-  "generated": "2026-12-09 15:00:16",
-  "today": "20261209",
+  "generated": "2026-12-09 15:05:03",
+  "today": "20261210",
   "emotion": "混沌期",
-  "alerts": [
-    {
-      "time": "09:48:07",
-      "type": "止损卖出",
-      "code": "000536",
-      "name": "华映科技",
-      "breakDate": "20261208",
-      "price": 4.1,
-      "note": "跌破5日线(4.11) 浮盈-10.28%",
-      "emotion": "混沌期"
-    }
-  ],
+  "alerts": [],
   "candidates": [
     {
       "code": "601811",

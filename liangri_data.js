@@ -1,8 +1,8 @@
 window.LIANGRI_DATA = {
- "generated": "2026-12-08 08:00:55",
+ "generated": "2026-12-10 09:00:43",
  "window": {
-  "start": "20260209",
-  "end": "20261208",
+  "start": "20260211",
+  "end": "20261210",
   "days": 200
  },
  "summary": {
@@ -11,7 +11,7 @@ window.LIANGRI_DATA = {
   "avgPnl": 1.72,
   "totalPnl": 34.39,
   "open": 0,
-  "missed": 35
+  "missed": 36
  },
  "records": [
   {
@@ -1034,6 +1034,24 @@ window.LIANGRI_DATA = {
    "breakDate": null,
    "lastBoardDate": "20261202",
    "lastBoardTurn": 52.04,
+   "buyDate": "",
+   "buyPrice": null,
+   "buyWay": "",
+   "sellDate": "",
+   "sellPrice": null,
+   "reason": "20261207 涨超7%未上板，不再买入",
+   "pnl": null,
+   "period": null,
+   "status": "未买入"
+  },
+  {
+   "code": "002268",
+   "name": "电科网安",
+   "boards": 5,
+   "selectDate": "20261210",
+   "breakDate": null,
+   "lastBoardDate": "20261209",
+   "lastBoardTurn": 21.82,
    "buyDate": "",
    "buyPrice": null,
    "buyWay": "",
