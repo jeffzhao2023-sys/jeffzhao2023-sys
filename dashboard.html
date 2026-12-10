@@ -278,9 +278,35 @@
 
 
     function safeInit(fn){ try{ fn(); }catch(e){ if(window.console) console.error(fn.name + " 渲染失败", e); } }
-    safeInit(initYushouci);
-    safeInit(initHighest);
-    safeInit(initLiangri);
+    function renderAll(){ safeInit(initYushouci); safeInit(initHighest); safeInit(initLiangri); }
+    renderAll();  // 首屏立即渲染
+
+    // ===== 自动刷新：每 10 秒带时间戳重拉三个数据文件后重绘（2026-12-10 用户要求） =====
+    var REFRESH_MS = 10000;
+    var FILES = ['highest_data.js', 'liangri_data.js', 'yushouci_data.js'];
+    var loading = false;
+    function refreshData(){
+      if(loading) return;
+      loading = true;
+      var left = FILES.length;
+      FILES.forEach(function(f){
+        var s = document.createElement('script');
+        s.src = f + '?t=' + Date.now() + '-' + Math.random().toString(36).slice(2,6);
+        s.charset = 'utf-8';
+        s.onload = s.onerror = function(){
+          if(--left <= 0){
+            H  = window.HIGHEST_DATA  || H;
+            LR = window.LIANGRI_DATA  || LR;
+            YC = window.YUSHOUCI_DATA || YC;
+            renderAll();
+            loading = false;
+          }
+        };
+        document.head.appendChild(s);
+      });
+    }
+    setInterval(refreshData, REFRESH_MS);
+    setTimeout(refreshData, 1500);  // 首次渲染后再补一次，避免首屏吃浏览器缓存
   </script>
 </body>
 </html>
