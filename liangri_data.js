@@ -1,8 +1,8 @@
 window.LIANGRI_DATA = {
- "generated": "2026-12-10 09:00:43",
+ "generated": "2026-12-11 09:05:14",
  "window": {
-  "start": "20260211",
-  "end": "20261210",
+  "start": "20260212",
+  "end": "20261211",
   "days": 200
  },
  "summary": {
@@ -994,8 +994,8 @@ window.LIANGRI_DATA = {
    "boards": 5,
    "selectDate": "20261126",
    "breakDate": null,
-   "lastBoardDate": "20261127",
-   "lastBoardTurn": 37.96,
+   "lastBoardDate": "20261210",
+   "lastBoardTurn": 33.98,
    "buyDate": "",
    "buyPrice": null,
    "buyWay": "",
