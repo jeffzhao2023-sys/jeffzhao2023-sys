@@ -1,29 +1,8 @@
 window.DUANBAN_DATA = {
-  "generated": "2026-12-11 15:00:11",
-  "today": "20261211",
+  "generated": "2026-12-11 15:05:03",
+  "today": "20261214",
   "emotion": "正常期",
-  "alerts": [
-    {
-      "time": "10:05:23",
-      "type": "止损卖出",
-      "code": "600198",
-      "name": "大唐电信",
-      "breakDate": "20261210",
-      "price": 8.23,
-      "note": "跌破5日线(8.25) 浮盈-9.16%",
-      "emotion": "正常期"
-    },
-    {
-      "time": "14:55:06",
-      "type": "返场买入",
-      "code": "600198",
-      "name": "大唐电信",
-      "breakDate": "20261207",
-      "price": 8.55,
-      "note": "止损后重新站上5日线(8.32)，返场买入",
-      "emotion": "混沌期"
-    }
-  ],
+  "alerts": [],
   "candidates": [
     {
       "code": "601811",
@@ -875,15 +854,16 @@ window.DUANBAN_DATA = {
     {
       "code": "000721",
       "name": "西安饮食",
-      "boards": 4,
-      "prevClose": 8.31,
-      "runUp": 53.3,
-      "selectDate": "20261211",
+      "boards": 5,
+      "prevClose": 9.14,
+      "runUp": 65.6,
+      "selectDate": "20261214",
       "baseClose": 8.31,
       "price": 9.14,
       "pct": 9.99,
       "sincePct": 9.99,
-      "status": "候选"
+      "status": "候选",
+      "firstSelectDate": "20261211"
     }
   ],
   "records": [
