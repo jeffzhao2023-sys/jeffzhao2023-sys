@@ -1,5 +1,5 @@
 window.DUANBAN_DATA = {
-  "generated": "2026-12-14 15:05:02",
+  "generated": "2026-12-14 15:35:02",
   "today": "20261214",
   "emotion": "正常期",
   "alerts": [
