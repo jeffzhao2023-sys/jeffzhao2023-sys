@@ -1,19 +1,8 @@
 window.DUANBAN_DATA = {
-  "generated": "2026-12-14 15:35:02",
-  "today": "20261214",
+  "generated": "2026-12-14 15:40:02",
+  "today": "20261215",
   "emotion": "正常期",
-  "alerts": [
-    {
-      "time": "09:32:04",
-      "type": "止损卖出",
-      "code": "600198",
-      "name": "大唐电信",
-      "breakDate": "20261211",
-      "price": 8.28,
-      "note": "跌破5日线(8.30) 浮盈-3.16%",
-      "emotion": "正常期"
-    }
-  ],
+  "alerts": [],
   "candidates": [
     {
       "code": "601811",
