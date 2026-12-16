@@ -1,7 +1,7 @@
 window.DUANBAN_DATA = {
   "generated": "2026-12-15 15:00:25",
-  "today": "20261215",
-  "emotion": "正常期",
+  "today": "20261216",
+  "emotion": "退潮期",
   "alerts": [],
   "candidates": [
     {
@@ -864,6 +864,19 @@ window.DUANBAN_DATA = {
       "sincePct": 20.34,
       "status": "候选",
       "firstSelectDate": "20261211"
+    },
+    {
+      "code": "600719",
+      "name": "大连热电",
+      "boards": 3,
+      "prevClose": 7.46,
+      "runUp": 40.2,
+      "selectDate": "20261216",
+      "baseClose": 7.46,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
+      "status": "候选"
     }
   ],
   "records": [
