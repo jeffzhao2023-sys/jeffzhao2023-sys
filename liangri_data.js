@@ -1,8 +1,8 @@
 window.LIANGRI_DATA = {
- "generated": "2026-12-16 15:16:08",
+ "generated": "2026-12-17 15:17:02",
  "window": {
-  "start": "20260225",
-  "end": "20261216",
+  "start": "20260226",
+  "end": "20261217",
   "days": 200
  },
  "summary": {
@@ -974,8 +974,8 @@ window.LIANGRI_DATA = {
    "boards": 5,
    "selectDate": "20261126",
    "breakDate": null,
-   "lastBoardDate": "20261210",
-   "lastBoardTurn": 33.98,
+   "lastBoardDate": "20261216",
+   "lastBoardTurn": 32.17,
    "buyDate": "",
    "buyPrice": null,
    "buyWay": "",
@@ -1012,8 +1012,8 @@ window.LIANGRI_DATA = {
    "boards": 6,
    "selectDate": "20261203",
    "breakDate": null,
-   "lastBoardDate": "20261202",
-   "lastBoardTurn": 52.04,
+   "lastBoardDate": "20261217",
+   "lastBoardTurn": 34.15,
    "buyDate": "",
    "buyPrice": null,
    "buyWay": "",
