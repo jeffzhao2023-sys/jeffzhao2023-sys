@@ -23,6 +23,7 @@
   th { background: #f8fafc; color: #374151; font-weight: 600; }
   tr:last-child td { border-bottom: none; }
   .emotion-recession { color: #ef4444; font-weight: 600; }
+  .retreat-banner { margin: 0 0 10px; padding: 10px 12px; border-radius: 8px; background: #fef2f2; border: 1px solid #fca5a5; color: #b91c1c; font-weight: 700; font-size: 14px; }
   .emotion-normal { color: #16a34a; }
   .emotion-up { color: #ef4444; font-weight: 600; }
   .emotion-down { color: #16a34a; font-weight: 600; }
@@ -172,7 +173,7 @@
       var h='<table><tr><th>买入日</th><th>情绪</th><th>选票时间</th><th>代码</th><th>名称</th><th>高度</th><th>买入价</th><th>炸板</th><th>状态</th><th>卖出日</th><th>卖出时间</th><th>卖出价</th><th>原因</th><th>收益率</th><th>周期</th></tr>';
       data.forEach(function(x){
         var pnlCls = (x.pnl==null||x.pnl===0) ? '' : (x.pnl>0 ? 'emotion-up' : 'emotion-down');
-        h+='<tr><td class="mono">'+esc(x.date)+'</td><td class="'+emotionClass(x.emotion)+'">'+esc(x.emotion||'—')+'</td><td class="mono">'+(x.time||"—")+'</td><td class="mono">'+esc(x.rec.code)+'</td><td>'+esc(x.rec.name)+'</td>'
+        h+='<tr><td class="mono">'+esc(x.date)+((H.retreat_by_day && H.retreat_by_day[x.date] && H.retreat_by_day[x.date].warn) ? ' <span class="emotion-recession">⚠️退潮</span>' : '')+'</td><td class="'+emotionClass(x.emotion)+'">'+esc(x.emotion||'—')+'</td><td class="mono">'+(x.time||"—")+'</td><td class="mono">'+esc(x.rec.code)+'</td><td>'+esc(x.rec.name)+'</td>'
           +'<td>'+esc(x.rec.height)+'</td><td class="mono">'+esc(x.buyPrice)+'</td>'
           +'<td>'+(x.zb||"—")+'</td>'
           +'<td>'+esc(x.status)+'</td><td class="mono">'+(x.sdate||"—")+'</td><td class="mono">'+(x.stime||"—")+'</td>'
@@ -185,7 +186,9 @@
     function initHighest(){
       if(!H || !H.days){ document.getElementById('subHighest').textContent='未找到数据：请运行 monitor_dash.py 生成 highest_data.js'; return; }
       document.getElementById('subHighest').textContent='最近成功检查：'+(H.lastCheck||H.generated)+'　·　数据更新时间：'+H.generated;
-      document.getElementById('highestAllBody').innerHTML = renderCombinedTable();
+      var rw = H.retreat || null;
+      var banner = (rw && rw.warn) ? '<div class="retreat-banner">⚠️ 退潮前兆：大盘昨日(' + esc(rw.d1) + ')成交额较前一日(' + esc(rw.d2) + ')缩量 ' + esc(rw.chg_pct) + '%（超过 10%）——谨慎出手（仅提示，不改变选股规则）</div>' : '';
+      document.getElementById('highestAllBody').innerHTML = banner + renderCombinedTable();
     }
     // ===== 两日最高板可低吸 =====
     function initLiangri(){
