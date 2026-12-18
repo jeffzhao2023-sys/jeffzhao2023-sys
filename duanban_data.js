@@ -1,7 +1,7 @@
 window.DUANBAN_DATA = {
   "generated": "2026-12-17 15:00:26",
-  "today": "20261217",
-  "emotion": "退潮期",
+  "today": "20261218",
+  "emotion": "混沌期",
   "alerts": [],
   "candidates": [
     {
@@ -883,15 +883,16 @@ window.DUANBAN_DATA = {
     {
       "code": "600376",
       "name": "首开股份",
-      "boards": 3,
-      "prevClose": 3.17,
-      "runUp": 37.2,
-      "selectDate": "20261217",
+      "boards": 4,
+      "prevClose": 3.49,
+      "runUp": 51.1,
+      "selectDate": "20261218",
       "baseClose": 3.17,
       "price": 3.49,
       "pct": 10.09,
       "sincePct": 10.09,
-      "status": "候选"
+      "status": "候选",
+      "firstSelectDate": "20261217"
     }
   ],
   "records": [

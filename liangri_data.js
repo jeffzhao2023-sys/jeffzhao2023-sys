@@ -1,24 +1,24 @@
 window.LIANGRI_DATA = {
- "generated": "2026-12-17 15:17:02",
+ "generated": "2026-12-18 09:07:27",
  "window": {
-  "start": "20260226",
-  "end": "20261217",
+  "start": "20260227",
+  "end": "20261218",
   "days": 200
  },
  "summary": {
-  "trades": 19,
-  "winRate": 36.8,
-  "avgPnl": 1.95,
-  "totalPnl": 37.1,
+  "trades": 21,
+  "winRate": 38.1,
+  "avgPnl": 2.27,
+  "totalPnl": 47.63,
   "open": 0,
-  "missed": 37
+  "missed": 36
  },
  "records": [
   {
    "code": "001896",
    "name": "豫能控股",
-   "boards": 5,
-   "selectDate": "20260226",
+   "boards": 6,
+   "selectDate": "20260227",
    "breakDate": "20260302",
    "lastBoardDate": "20260227",
    "lastBoardTurn": 8.39,
@@ -152,15 +152,17 @@ window.LIANGRI_DATA = {
    "breakDate": "20260410",
    "lastBoardDate": "20260409",
    "lastBoardTurn": 28.0,
-   "buyDate": "",
-   "buyPrice": null,
-   "buyWay": "",
-   "sellDate": "",
-   "sellPrice": null,
-   "reason": "20260414 炸板，不再买入",
-   "pnl": null,
-   "period": null,
-   "status": "未买入"
+   "buyDate": "20260414",
+   "buyTime": "2026-04-14 09:30:00",
+   "buyPrice": 20.63,
+   "buyWay": "跌停打开买入",
+   "sellTime": "2026-04-14 13:00:00",
+   "sellDate": "20260414",
+   "sellPrice": 23.15,
+   "reason": "炸板卖出",
+   "pnl": 12.22,
+   "period": 0,
+   "status": "已了结"
   },
   {
    "code": "600743",
@@ -857,24 +859,6 @@ window.LIANGRI_DATA = {
    "status": "已了结"
   },
   {
-   "code": "600327",
-   "name": "大东方",
-   "boards": 5,
-   "selectDate": "20261113",
-   "breakDate": "20261113",
-   "lastBoardDate": "20261112",
-   "lastBoardTurn": 38.62,
-   "buyDate": "",
-   "buyPrice": null,
-   "buyWay": "",
-   "sellDate": "",
-   "sellPrice": null,
-   "reason": "20261117 退潮期，不再买入",
-   "pnl": null,
-   "period": null,
-   "status": "未买入"
-  },
-  {
    "code": "603366",
    "name": "日出东方",
    "boards": 5,
@@ -891,6 +875,26 @@ window.LIANGRI_DATA = {
    "pnl": null,
    "period": null,
    "status": "未买入"
+  },
+  {
+   "code": "600327",
+   "name": "大东方",
+   "boards": 5,
+   "selectDate": "20261113",
+   "breakDate": "20261113",
+   "lastBoardDate": "20261112",
+   "lastBoardTurn": 38.62,
+   "buyDate": "20261117",
+   "buyTime": "2026-11-17 10:18:00",
+   "buyPrice": 5.32,
+   "buyWay": "跌停打开买入",
+   "sellTime": "2026-11-17 14:50:00",
+   "sellDate": "20261117",
+   "sellPrice": 5.23,
+   "reason": "跌破断板日开盘价",
+   "pnl": -1.69,
+   "period": 0,
+   "status": "已了结"
   },
   {
    "code": "002148",
@@ -1056,6 +1060,24 @@ window.LIANGRI_DATA = {
    "sellDate": "",
    "sellPrice": null,
    "reason": "20261215 退潮期，不再买入",
+   "pnl": null,
+   "period": null,
+   "status": "未买入"
+  },
+  {
+   "code": "600376",
+   "name": "首开股份",
+   "boards": 4,
+   "selectDate": "20261218",
+   "breakDate": null,
+   "lastBoardDate": "20261217",
+   "lastBoardTurn": 12.65,
+   "buyDate": "",
+   "buyPrice": null,
+   "buyWay": "",
+   "sellDate": "",
+   "sellPrice": null,
+   "reason": "未断板",
    "pnl": null,
    "period": null,
    "status": "未买入"
