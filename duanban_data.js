@@ -1,7 +1,7 @@
 window.DUANBAN_DATA = {
-  "generated": "2026-12-18 15:00:23",
+  "generated": "2026-12-18 15:05:04",
   "today": "20261218",
-  "emotion": "混沌期",
+  "emotion": "退潮期",
   "alerts": [],
   "candidates": [
     {
