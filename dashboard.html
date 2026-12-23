@@ -98,7 +98,7 @@
     var LR = window.LIANGRI_DATA || null;
     var YC = window.YUSHOUCI_DATA || null;
     function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
-    function emotionClass(e){ if(!e || e==='暂无数据')return ''; if(e.indexOf('退潮')>=0)return 'emotion-recession'; if(e.indexOf('混沌')>=0)return 'emotion-chaos'; return 'emotion-normal'; }
+    function cycleClass(c){ if(!c || c==='暂无数据')return ''; if(c.indexOf('退潮')>=0)return 'emotion-recession'; if(c.indexOf('炸板')>=0)return 'emotion-chaos'; return 'emotion-normal'; }
 
     function parseYMD(v){
       if(!v) return null;
@@ -165,15 +165,15 @@
         else { status="—"; }
         return {date:row.date, rec:row.rec, time:row.rec.time, status:status, buyPrice:buyPrice,
                 zb:row.rec.zb,
-                emotion:H.emotions ? H.emotions[row.date] : '',
+                cycle:row.rec.cycle || '',
                 sdate:sdate, stime:stime, sprice:sprice, reason:reason, pnl:pnl, period:period, cost:cost};
       });
       data.sort(function(a,b){ return a.date>b.date?-1:(a.date<b.date?1:0); });  // 最近在上,最早在下
       if(data.length===0) return '<div class="empty-tip">暂无记录</div>';
-      var h='<table><tr><th>买入日</th><th>情绪</th><th>选票时间</th><th>代码</th><th>名称</th><th>高度</th><th>买入价</th><th>炸板</th><th>状态</th><th>卖出日</th><th>卖出时间</th><th>卖出价</th><th>原因</th><th>收益率</th><th>周期</th></tr>';
+      var h='<table><tr><th>买入日</th><th>退潮提示</th><th>选票时间</th><th>代码</th><th>名称</th><th>高度</th><th>买入价</th><th>炸板</th><th>状态</th><th>卖出日</th><th>卖出时间</th><th>卖出价</th><th>原因</th><th>收益率</th><th>周期</th></tr>';
       data.forEach(function(x){
         var pnlCls = (x.pnl==null||x.pnl===0) ? '' : (x.pnl>0 ? 'emotion-up' : 'emotion-down');
-        h+='<tr><td class="mono">'+esc(x.date)+((H.retreat_by_day && H.retreat_by_day[x.date] && H.retreat_by_day[x.date].warn) ? ' <span class="emotion-recession">⚠️退潮</span>' : '')+'</td><td class="'+emotionClass(x.emotion)+'">'+esc(x.emotion||'—')+'</td><td class="mono">'+(x.time||"—")+'</td><td class="mono">'+esc(x.rec.code)+'</td><td>'+esc(x.rec.name)+'</td>'
+        h+='<tr><td class="mono">'+esc(x.date)+((H.retreat_by_day && H.retreat_by_day[x.date] && H.retreat_by_day[x.date].warn) ? ' <span class="emotion-recession">⚠️退潮</span>' : '')+'</td><td class="'+cycleClass(x.cycle)+'">'+esc(x.cycle||'—')+'</td><td class="mono">'+(x.time||"—")+'</td><td class="mono">'+esc(x.rec.code)+'</td><td>'+esc(x.rec.name)+'</td>'
           +'<td>'+esc(x.rec.height)+'</td><td class="mono">'+esc(x.buyPrice)+'</td>'
           +'<td>'+(x.zb||"—")+'</td>'
           +'<td>'+esc(x.status)+'</td><td class="mono">'+(x.sdate||"—")+'</td><td class="mono">'+(x.stime||"—")+'</td>'
