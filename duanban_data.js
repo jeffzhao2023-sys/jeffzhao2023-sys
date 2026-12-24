@@ -1,6 +1,6 @@
 window.DUANBAN_DATA = {
-  "generated": "2026-12-23 15:05:03",
-  "today": "20261223",
+  "generated": "2026-12-23 15:10:03",
+  "today": "20261224",
   "emotion": "退潮期",
   "alerts": [],
   "candidates": [
@@ -907,6 +907,19 @@ window.DUANBAN_DATA = {
       "price": 12.0,
       "pct": -9.98,
       "sincePct": -18.97,
+      "status": "候选"
+    },
+    {
+      "code": "000573",
+      "name": "粤宏远Ａ",
+      "boards": 3,
+      "prevClose": 6.75,
+      "runUp": 67.5,
+      "selectDate": "20261224",
+      "baseClose": 6.75,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
       "status": "候选"
     }
   ],
