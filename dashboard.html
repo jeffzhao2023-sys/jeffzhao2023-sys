@@ -98,7 +98,7 @@
     var LR = window.LIANGRI_DATA || null;
     var YC = window.YUSHOUCI_DATA || null;
     function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
-    function cycleClass(c){ if(!c || c==='暂无数据')return ''; if(c.indexOf('退潮')>=0)return 'emotion-recession'; if(c.indexOf('炸板')>=0)return 'emotion-chaos'; return 'emotion-normal'; }
+    function cycleClass(c){ if(!c || c==='暂无数据' || c==='未知')return ''; if(c.indexOf('退潮')>=0)return 'emotion-recession'; if(c.indexOf('炸板')>=0)return 'emotion-chaos'; return 'emotion-normal'; }
 
     function parseYMD(v){
       if(!v) return null;
