@@ -1,8 +1,8 @@
 window.LIANGRI_DATA = {
- "generated": "2026-12-22 15:15:53",
+ "generated": "2026-12-25 07:55:51",
  "window": {
-  "start": "20260303",
-  "end": "20261222",
+  "start": "20260306",
+  "end": "20261225",
   "days": 200
  },
  "summary": {
@@ -996,8 +996,8 @@ window.LIANGRI_DATA = {
    "boards": 6,
    "selectDate": "20261203",
    "breakDate": null,
-   "lastBoardDate": "20261217",
-   "lastBoardTurn": 34.15,
+   "lastBoardDate": "20261223",
+   "lastBoardTurn": 43.06,
    "buyDate": "",
    "buyPrice": null,
    "buyWay": "",
@@ -1050,8 +1050,8 @@ window.LIANGRI_DATA = {
    "boards": 4,
    "selectDate": "20261218",
    "breakDate": null,
-   "lastBoardDate": "20261218",
-   "lastBoardTurn": 19.66,
+   "lastBoardDate": "20261224",
+   "lastBoardTurn": 10.72,
    "buyDate": "",
    "buyPrice": null,
    "buyWay": "",
@@ -1067,7 +1067,7 @@ window.LIANGRI_DATA = {
    "name": "国光电器",
    "boards": 4,
    "selectDate": "20261222",
-   "breakDate": null,
+   "breakDate": "20261222",
    "lastBoardDate": "20261221",
    "lastBoardTurn": 37.75,
    "buyDate": "",
@@ -1075,7 +1075,7 @@ window.LIANGRI_DATA = {
    "buyWay": "",
    "sellDate": "",
    "sellPrice": null,
-   "reason": "未断板",
+   "reason": "20261222 退潮期，不再买入",
    "pnl": null,
    "period": null,
    "status": "未买入"
