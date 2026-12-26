@@ -1,5 +1,5 @@
 window.LIANGRI_DATA = {
- "generated": "2026-12-25 14:12:29",
+ "generated": "2026-12-26 13:19:04",
  "window": {
   "start": "20260306",
   "end": "20261225",
@@ -475,7 +475,7 @@ window.LIANGRI_DATA = {
    "buyWay": "",
    "sellDate": "",
    "sellPrice": null,
-   "reason": "20260730 退潮期，不再买入",
+   "reason": "20260730 起连续两日破5日线，不再买入",
    "pnl": null,
    "period": null,
    "status": "未买入"
