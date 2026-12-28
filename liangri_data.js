@@ -1,8 +1,8 @@
 window.LIANGRI_DATA = {
- "generated": "2026-12-26 13:19:04",
+ "generated": "2026-12-28 15:16:26",
  "window": {
-  "start": "20260306",
-  "end": "20261225",
+  "start": "20260309",
+  "end": "20261228",
   "days": 200
  },
  "summary": {
@@ -11,7 +11,7 @@ window.LIANGRI_DATA = {
   "avgPnl": 2.12,
   "totalPnl": 42.44,
   "open": 0,
-  "missed": 37
+  "missed": 38
  },
  "records": [
   {
@@ -958,8 +958,8 @@ window.LIANGRI_DATA = {
    "boards": 5,
    "selectDate": "20261126",
    "breakDate": null,
-   "lastBoardDate": "20261216",
-   "lastBoardTurn": 32.17,
+   "lastBoardDate": "20261228",
+   "lastBoardTurn": 10.17,
    "buyDate": "",
    "buyPrice": null,
    "buyWay": "",
@@ -1076,6 +1076,24 @@ window.LIANGRI_DATA = {
    "sellDate": "",
    "sellPrice": null,
    "reason": "20261222 退潮期，不再买入",
+   "pnl": null,
+   "period": null,
+   "status": "未买入"
+  },
+  {
+   "code": "002101",
+   "name": "广东鸿图",
+   "boards": 4,
+   "selectDate": "20261228",
+   "breakDate": "20261228",
+   "lastBoardDate": "20261225",
+   "lastBoardTurn": 2.21,
+   "buyDate": "",
+   "buyPrice": null,
+   "buyWay": "",
+   "sellDate": "",
+   "sellPrice": null,
+   "reason": "断板未买入",
    "pnl": null,
    "period": null,
    "status": "未买入"
