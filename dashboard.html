@@ -197,6 +197,18 @@
       function sign(v){ return (v==null)?'—':((v>0?'+':'')+v+'%'); }
       var rows=(LR.records||[]).slice();
       rows.sort(function(a,b){ return (a.buyDate||a.selectDate||'')<(b.buyDate||b.selectDate||'')?1:-1; });
+      // 未买入的短标注（2026-12-28 用户要求：在列表里把未买入原因标出来）
+      function missTag(r){
+        if(r.status!=='未买入') return '';
+        var s=r.reason||'';
+        if(s.indexOf('炸板')>=0) return '炸板';
+        if(s.indexOf('退潮')>=0) return '退潮期';
+        if(s.indexOf('破5日线')>=0) return '两日破5日线';
+        if(s.indexOf('7%')>=0) return '7%未上板';
+        if(s.indexOf('未断板')>=0) return '未断板';
+        if(s.indexOf('断板未买入')>=0) return '候选B·待观察';
+        return s;
+      }
       if(rows.length===0){ body.innerHTML='<div class="empty-tip">窗口内无符合条件的个股</div>'; return; }
       var h='<table><tr><th>买入日</th><th>代码</th><th>名称</th><th>连板</th><th>最后板换手率</th><th>状态</th><th>买入价</th><th>方式</th>'
         +'<th>卖出日</th><th>卖出价</th><th>原因</th><th>收益率</th><th>周期</th></tr>';
@@ -209,7 +221,8 @@
           +'<td>'+esc(r.boards)+'板</td>'
           +'<td class="mono" title="'+esc(r.lastBoardDate||'')+'">'
           +((r.lastBoardTurn!=null)?(r.lastBoardTurn+'%'):'—')+'</td>'
-          +'<td'+(r.status==='未买入'?' class="empty-tip"':'')+'>'+esc(r.status||'—')+'</td>'
+          +'<td'+(r.status==='未买入'?' class="empty-tip"':'')+'>'+esc(r.status||'—')
+            +(missTag(r)?'<span style="display:block;font-size:12px;color:#b45309">（'+esc(missTag(r))+'）</span>':'')+'</td>'
           +'<td class="mono">'+(r.buyPrice!=null?r.buyPrice:'—')+'</td>'
           +'<td>'+esc(r.buyWay||'—')+'</td>'
           +'<td class="mono">'+ymd(r.sellDate)+'</td>'
