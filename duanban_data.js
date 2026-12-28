@@ -1,7 +1,7 @@
 window.DUANBAN_DATA = {
   "generated": "2026-12-25 15:00:14",
-  "today": "20261225",
-  "emotion": "混沌期",
+  "today": "20261228",
+  "emotion": "退潮期",
   "alerts": [],
   "candidates": [
     {
@@ -923,6 +923,19 @@ window.DUANBAN_DATA = {
       "status": "候选",
       "breakDate": "20261224",
       "breakNoBuy": "放量断板"
+    },
+    {
+      "code": "002101",
+      "name": "广东鸿图",
+      "boards": 4,
+      "prevClose": 10.66,
+      "runUp": 49.7,
+      "selectDate": "20261228",
+      "baseClose": 10.66,
+      "price": null,
+      "pct": null,
+      "sincePct": null,
+      "status": "候选"
     }
   ],
   "records": [
