@@ -230,7 +230,9 @@
         var ev=evDateOf(r), evDate=ev.d, evTag=ev.tag;
         var dkey=evDate;
         var mkt=(String(r.code||'').charAt(0)==='6')?'sh':'sz';   // 6开头看上证，其余看深证
-        var vcRow=VC[dkey]||null;
+        // 2026-12-29 用户最终确认：**只有实际买入的（有 buyDate）才显示增减量，按买入日当天数据算；
+        // 没有实际买入的一律留空（显示 —）**
+        var vcRow=(r.buyDate ? (VC[r.buyDate]||null) : null);
         var vc=vcRow && vcRow[mkt] ? vcRow[mkt] : null;
         var dateCell = evDate ? (ymd(evDate)+(evTag?'<span style="display:block;font-size:12px;color:#9ca3af">'+evTag+'</span>':'')) : '—';
         var vcTip = vc ? (mkt==='sh' ? '上证指数' : '深证成指')+' '+esc(dkey.slice(0,4)+'-'+dkey.slice(4,6)+'-'+dkey.slice(6,8))+' 成交额 vs 前5日均值' : '';
