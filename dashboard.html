@@ -219,7 +219,9 @@
       rows.forEach(function(r){
         var pc=(r.pnl==null||r.pnl===0)?'':(r.pnl>0?'emotion-up':'emotion-down');
         var dkey=(r.buyDate||r.selectDate||'');
-        var vc=VC[dkey]||null;
+        var mkt=(String(r.code||'').charAt(0)==='6')?'sh':'sz';   // 6开头看上证，其余看深证
+        var vcRow=VC[dkey]||null;
+        var vc=vcRow && vcRow[mkt] ? vcRow[mkt] : null;
         h+='<tr>'
           +'<td class="mono">'+ymd(r.buyDate)+'</td>'
           +'<td class="'+chgClass(vc)+'">'+esc(vc?vc.text:'—')+'</td>'
