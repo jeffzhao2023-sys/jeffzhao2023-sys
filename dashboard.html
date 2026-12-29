@@ -213,12 +213,16 @@
         return s;
       }
       if(rows.length===0){ body.innerHTML='<div class="empty-tip">窗口内无符合条件的个股</div>'; return; }
-      var h='<table><tr><th>买入日</th><th>代码</th><th>名称</th><th>连板</th><th>最后板换手率</th><th>状态</th><th>买入价</th><th>方式</th>'
+      var VC=(LR.vol_chg_by_day||{});
+      var h='<table><tr><th>买入日</th><th>增减量</th><th>代码</th><th>名称</th><th>连板</th><th>最后板换手率</th><th>状态</th><th>买入价</th><th>方式</th>'
         +'<th>卖出日</th><th>卖出价</th><th>原因</th><th>收益率</th><th>周期</th></tr>';
       rows.forEach(function(r){
         var pc=(r.pnl==null||r.pnl===0)?'':(r.pnl>0?'emotion-up':'emotion-down');
+        var dkey=(r.buyDate||r.selectDate||'');
+        var vc=VC[dkey]||null;
         h+='<tr>'
           +'<td class="mono">'+ymd(r.buyDate)+'</td>'
+          +'<td class="'+chgClass(vc)+'">'+esc(vc?vc.text:'—')+'</td>'
           +'<td class="mono">'+esc(r.code)+'</td>'
           +'<td>'+esc(r.name)+'</td>'
           +'<td>'+esc(r.boards)+'板</td>'
