@@ -1,8 +1,8 @@
 window.LIANGRI_DATA = {
- "generated": "2026-12-28 15:16:26",
+ "generated": "2026-12-29 15:16:12",
  "window": {
-  "start": "20260309",
-  "end": "20261228",
+  "start": "20260310",
+  "end": "20261229",
   "days": 200
  },
  "summary": {
@@ -996,8 +996,8 @@ window.LIANGRI_DATA = {
    "boards": 6,
    "selectDate": "20261203",
    "breakDate": null,
-   "lastBoardDate": "20261223",
-   "lastBoardTurn": 43.06,
+   "lastBoardDate": "20261229",
+   "lastBoardTurn": 28.55,
    "buyDate": "",
    "buyPrice": null,
    "buyWay": "",
@@ -1100,18 +1100,6 @@ window.LIANGRI_DATA = {
   }
  ],
  "vol_chg_by_day": {
-  "20260309": {
-   "sh": {
-    "pct": 0.7,
-    "dir": "增",
-    "text": "增 0.7%"
-   },
-   "sz": {
-    "pct": 1.3,
-    "dir": "增",
-    "text": "增 1.3%"
-   }
-  },
   "20260310": {
    "sh": {
     "pct": -10.3,
@@ -3498,6 +3486,18 @@ window.LIANGRI_DATA = {
     "pct": -14.3,
     "dir": "减",
     "text": "减 14.3%"
+   }
+  },
+  "20261229": {
+   "sh": {
+    "pct": -7.4,
+    "dir": "减",
+    "text": "减 7.4%"
+   },
+   "sz": {
+    "pct": -7.8,
+    "dir": "减",
+    "text": "减 7.8%"
    }
   }
  }
