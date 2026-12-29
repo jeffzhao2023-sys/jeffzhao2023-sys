@@ -198,8 +198,17 @@
       var body=document.getElementById('liangriBody');
       if(!LR || !LR.records){ body.innerHTML='<div class="empty-tip">未找到数据：请运行 scan_history.py 生成 liangri_data.js</div>'; return; }
       function sign(v){ return (v==null)?'—':((v>0?'+':'')+v+'%'); }
+      // 增减量/日期一律按「买入日」当天：有买入日用 buyDate；没买入的用断板日（买入A 的判断日），
+      // 连断板日都没有（炸板/7%未上板提前取消）就用原因里那天的日期；不按建档日。2026-12-29 用户确认
+      function evDateOf(r){
+        if(r.buyDate) return {d:r.buyDate, tag:''};
+        if(r.breakDate) return {d:r.breakDate, tag:'（断板日）'};
+        var mm=String(r.reason||'').match(/\d{8}/);
+        if(mm) return {d:mm[0], tag:'（取消日）'};
+        return {d:r.selectDate||'', tag:'（建档日）'};
+      }
       var rows=(LR.records||[]).slice();
-      rows.sort(function(a,b){ return (a.buyDate||a.selectDate||'')<(b.buyDate||b.selectDate||'')?1:-1; });
+      rows.sort(function(a,b){ var da=evDateOf(a).d, db=evDateOf(b).d; return da<db?1:(da>db?-1:0); });
       // 未买入的短标注（2026-12-28 用户要求：在列表里把未买入原因标出来）
       function missTag(r){
         if(r.status!=='未买入') return '';
@@ -218,13 +227,12 @@
         +'<th>卖出日</th><th>卖出价</th><th>原因</th><th>收益率</th><th>周期</th></tr>';
       rows.forEach(function(r){
         var pc=(r.pnl==null||r.pnl===0)?'':(r.pnl>0?'emotion-up':'emotion-down');
-        var dkey=(r.buyDate||r.selectDate||'');
+        var ev=evDateOf(r), evDate=ev.d, evTag=ev.tag;
+        var dkey=evDate;
         var mkt=(String(r.code||'').charAt(0)==='6')?'sh':'sz';   // 6开头看上证，其余看深证
         var vcRow=VC[dkey]||null;
         var vc=vcRow && vcRow[mkt] ? vcRow[mkt] : null;
-        // 未买入的没有买入日，用建档日（selectDate）显示，避免多行都显示“—”让人误以为同一天
-        var dateCell = r.buyDate ? ymd(r.buyDate)
-          : (r.selectDate ? ymd(r.selectDate)+'<span style="display:block;font-size:12px;color:#9ca3af">（建档日）</span>' : '—');
+        var dateCell = evDate ? (ymd(evDate)+(evTag?'<span style="display:block;font-size:12px;color:#9ca3af">'+evTag+'</span>':'')) : '—';
         var vcTip = vc ? (mkt==='sh' ? '上证指数' : '深证成指')+' '+esc(dkey.slice(0,4)+'-'+dkey.slice(4,6)+'-'+dkey.slice(6,8))+' 成交额 vs 前5日均值' : '';
         h+='<tr>'
           +'<td class="mono">'+dateCell+'</td>'
