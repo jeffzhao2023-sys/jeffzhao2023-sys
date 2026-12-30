@@ -1,6 +1,6 @@
 window.DUANBAN_DATA = {
-  "generated": "2026-12-29 15:15:02",
-  "today": "20261229",
+  "generated": "2026-12-29 15:25:02",
+  "today": "20261230",
   "emotion": "混沌期",
   "alerts": [],
   "candidates": [
@@ -942,15 +942,16 @@ window.DUANBAN_DATA = {
     {
       "code": "002212",
       "name": "天融信",
-      "boards": 3,
-      "prevClose": 9.32,
-      "runUp": 47.0,
-      "selectDate": "20261229",
+      "boards": 4,
+      "prevClose": 10.25,
+      "runUp": 49.4,
+      "selectDate": "20261230",
       "baseClose": 9.32,
       "price": 10.25,
       "pct": 9.98,
       "sincePct": 9.98,
-      "status": "候选"
+      "status": "候选",
+      "firstSelectDate": "20261229"
     }
   ],
   "records": [
